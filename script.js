@@ -1,5 +1,3 @@
-const button = document.getElementById("ctaBtn");
-
-button.addEventListener("click", () => {
-    alert("Welcome! Thanks for getting started with GreenTech.");
+document.getElementById("learnMoreBtn").addEventListener("click", function() {
+    alert("Welcome to Alex Tech Guru! Your technology partner for websites, coding, and computer solutions.");
 });
